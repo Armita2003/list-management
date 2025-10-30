@@ -13,19 +13,6 @@ A modern, interactive list management application built with Next.js 16, React 1
 - **Empty State**: Helpful UI when no items exist
 - **Hover Interactions**: Smooth transitions and visual feedback
 
-## Project Structure
-
-\`\`\`
-├── app/
-│   ├── page.tsx          # Main application page with state management
-│   ├── layout.tsx        # Root layout component
-│   └── globals.css       # Global styles and Tailwind configuration
-├── components/
-│   ├── list-item.tsx     # Individual list item component
-│   └── item-modal.tsx    # Modal for creating/editing items
-└── README.md             # This file
-\`\`\`
-
 ## Core Components
 
 ### 1. Main Page (`app/page.tsx`)
